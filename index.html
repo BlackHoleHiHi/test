@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <!-- Thiết lập mã hóa ký tự cho trang web -->
+    <meta charset="UTF-8">
+    <!-- Hỗ trợ giao diện responsive cho các thiết bị -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- [cite: 18] -->
+    <!-- Tiêu đề của trang web -->
+    <title>BK's Book shop</title> <!-- [cite: 16] -->
+</head>
+<body>
+    <!-- Phần đầu trang với tiêu đề và menu điều hướng -->
+    <header>
+        <h1>BK's Book shop</h1> <!-- [cite: 20] -->
+        <!-- Menu điều hướng -->
+        <nav> <!-- [cite: 21] -->
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#">Sản phẩm</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Nội dung chính của trang -->
+    <main>
+        <!-- Phần giới thiệu -->
+        <section class="gioi-thieu">
+            <h2>Welcome to BK's Book shop!</h2>
+            <p>Nơi cung cấp những đầu sách hay nhất cho bạn.</p>
+        </section>
+
+        <!-- Danh sách sản phẩm nổi bật -->
+        <section id="product-list">
+            <h2>Sản phẩm nổi bật</h2>
+            
+            <article class="product-item">
+                <h3>Sách "Nhà Giả Kim"</h3>
+                <p>Một cuốn tiểu thuyết kinh điển về hành trình theo đuổi vận mệnh.</p>
+                <!-- Giá sản phẩm -->
+                <p>Giá: <span>120.000 VNĐ</span></p>
+            </article>
+
+            <article class="product-item">
+                <h3>Sách "Đắc Nhân Tâm"</h3>
+                <p>Nghệ thuật giao tiếp và ứng xử thông minh.</p>
+                <p>Giá: <span>150.000 VNĐ</span></p>
+            </article>
+
+            <article class="product-item">
+                <h3>Sách "Tội Ác và Trừng Phạt"</h3>
+                <p>Tiểu thuyết tâm lý tội phạm sâu sắc của Dostoevsky.</p>
+                <p>Giá: <span>180.000 VNĐ</span></p>
+            </article>
+        </section>
+
+        <!-- Form liên hệ -->
+        <section id="contact-form">
+            <h2>Liên hệ với chúng tôi</h2>
+            <form>
+                <!-- Trường nhập họ tên -->
+                <div>
+                    <label for="ho-ten">Họ và Tên:</label>
+                    <input type="text" id="ho-ten" name="ho-ten" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <!-- Trường nhập thông điệp -->
+                <div>
+                    <label for="thong-diep">Thông điệp:</label>
+                    <textarea id="thong-diep" name="thong-diep" rows="4"></textarea>
+                </div>
+                <!-- Nút gửi form -->
+                <div>
+                    <button type="submit">Gửi</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Chân trang -->
+    <footer>
+        <!-- Thông tin bản quyền -->
+        <p>&copy; 2025 BK's Book shop. Mọi quyền được bảo lưu.</p>
+    </footer>
+</body>
+</html>
