@@ -1,72 +1,108 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BK's Book Shop</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BK's Book Shop</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>BK's Book Shop</h1>
-        <nav>
-            <ul>
-                <li><a href="#">Trang chủ</a></li>
-                <li><a href="#">Sản phẩm</a></li>
-                <li><a href="#">Liên hệ</a></li>
-            </ul>
-        </nav>
-    </header>
+    <header>
+        <h1>BK's Book Shop</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#">Sản phẩm</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <main>
-        <section class="gioi-thieu">
-            <h2>Welcome to BK's Book Shop!</h2>
-            <p>Nơi cung cấp những đầu sách hay nhất cho bạn.</p>
-        </section>
+    <main>
+                <section class="gioi-thieu">
+            <h2>Welcome to BK's Book Shop!</h2>
+            <p>Nơi cung cấp những đầu sách hay nhất cho bạn.</p>
+        </section>
 
-        <section id="product-list">
-            <h2>Sản phẩm nổi bật</h2>
-            <article class="product-item">
-                <h3>Sách "Nhà Giả Kim"</h3>
-                <p>Một cuốn tiểu thuyết kinh điển về hành trình theo đuổi vận mệnh.</p>
-                <p>Giá: <span>120.000 VNĐ</span></p>
-            </article>
-            <article class="product-item">
-                <h3>Sách "Đắc Nhân Tâm"</h3>
-                <p>Nghệ thuật giao tiếp và ứng xử thông minh.</p>
-                <p>Giá: <span>150.000 VNĐ</span></p>
-            </article>
-            <article class="product-item">
-                <h3>Sách "Tội Ác và Trừng Phạt"</h3>
-                <p>Tiểu thuyết tâm lý tội phạm sâu sắc của Dostoevsky.</p>
-                <p>Giá: <span>180.000 VNĐ</span></p>
-            </article>
-        </section>
+                <section class="search-bar">
+            <input type="text" id="searchInput" placeholder="Tìm kiếm sản phẩm...">
+            <button id="searchBtn">Tìm</button>
+        </section>
 
-        <section id="contact-form">
-            <h2>Liên hệ với chúng tôi</h2>
-            <form>
-                <div>
-                    <label for="ho-ten">Họ và Tên:</label>
-                    <input type="text" id="ho-ten" name="ho-ten" required>
-                </div>
-                <div>
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <div>
-                    <label for="thong-diep">Thông điệp:</label>
-                    <textarea id="thong-diep" name="thong-diep" rows="4"></textarea>
-                </div>
-                <div>
-                    <button type="submit">Gửi</button>
-                </div>
-            </form>
-        </section>
-    </main>
+                <button id="addProductBtn">Thêm sản phẩm</button>
 
-    <footer>
-        <p>&copy; 2025 BK's Book Shop. Mọi quyền được bảo lưu.</p>
-    </footer>
-</body>
+                <form id="addProductForm" class="hidden"> 
+            <h3>Thêm sản phẩm mới</h3> 
+            
+            <div>
+                <label for="newName">Tên sản phẩm: </label>
+                <input type="text" id="newName" required> 
+            </div>
+            
+            <div>
+                <label for="newPrice">Giá: </label>
+                <input type="number" id="newPrice" required> 
+            </div>
+
+            <div>
+                <label for="newDesc">Mô tả: </label>
+                <textarea id="newDesc" rows="3"></textarea> 
+            </div>
+            
+            <div>
+                <button type="submit">Thêm</button> 
+                <button type="button" id="cancelBtn">Hủy</button> 
+            </div>
+
+            <p id="errorMsg" style="color:red;"></p>
+        </form>
+        
+                <section id="product-list">
+            <h2>Sản phẩm nổi bật</h2>
+            <article class="product-item">
+                <h3>Sách "Nhà Giả Kim"</h3>
+                <p>Một cuốn tiểu thuyết kinh điển về hành trình theo đuổi vận mệnh.</p>
+                <p>Giá: <span>120.000 VNĐ</span></p>
+            </article>
+            <article class="product-item">
+                <h3>Sách "Đắc Nhân Tâm"</h3>
+                <p>Nghệ thuật giao tiếp và ứng xử thông minh.</p>
+                <p>Giá: <span>150.000 VNĐ</span></p>
+            </article>
+            <article class="product-item">
+                <h3>Sách "Tội Ác và Trừng Phạt"</h3>
+                <p>Tiểu thuyết tâm lý tội phạm sâu sắc của Dostoevsky.</p>
+                <p>Giá: <span>180.000 VNĐ</span></p>
+            </article>
+        </section>
+
+                <section id="contact-form">
+            <h2>Liên hệ với chúng tôi</h2>
+            <form>
+                <div>
+                    <label for="ho-ten">Họ và Tên:</label>
+                    <input type="text" id="ho-ten" name="ho-ten" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+              . </div>
+                <div>
+                    <label for="thong-diep">Thông điệp:</label>
+                    <textarea id="thong-diep" name="thong-diep" rows="4"></textarea>
+                </div>
+                <div>
+                    <button type="submit">Gửi</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 BK's Book Shop. Mọi quyền được bảo lưu.</p>
+    </footer>
+
+        <script src="script.js"></script>
+
+</body> 
 </html>
